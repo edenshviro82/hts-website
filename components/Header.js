@@ -12,6 +12,7 @@ const pages = [
   ['suppliers', '/suppliers'],
   ['about', '/about-us'],
   ['contact', '/contact'],
+  ['accessibility', '/accessibility'],
 ];
 
 export default function Header({ lang }) {

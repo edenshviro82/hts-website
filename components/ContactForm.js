@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useState } from 'react';
 import { company } from '@/data/company';
 import { getText } from '@/lib/i18n';
@@ -63,6 +64,10 @@ export default function ContactForm({ lang }) {
         <textarea id="message" name="message" rows={6} required />
       </div>
       <div className="wide">
+        {/* Section 11 of the Israeli Privacy Protection Law: shown before the details are sent. */}
+        <p className="notice">
+          {t.notice} <Email address={company.emails[0]} />. <Link href={`/${lang}/privacy`}>{t.noticeLink}</Link>
+        </p>
         <button type="submit" className="pill" disabled={status === 'sending'}>
           {status === 'sending' ? t.sending : t.send}
         </button>

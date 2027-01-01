@@ -79,7 +79,7 @@ export const products = [
   { id: 'capping', stage: 'packaging', en: 'Capping machines', he: 'מכונות סגירה', makers: ['ima-safe', 'ima-industries'] },
   { id: 'labelling', stage: 'packaging', en: 'Labelling', he: 'תיוג', makers: ['ima'] },
   { id: 'lifting-columns', stage: 'packaging', en: 'Lifting columns', he: 'עמודי הרמה', makers: ['ima'] },
-  { id: 'vials', stage: 'packaging', en: 'Vials', he: 'בקבוקונים', makers: ['mueller-mueller', 'iso'] },
+  { id: 'vials', stage: 'packaging', en: 'Vials', he: 'בקבוקונים', makers: ['mueller-mueller'] },
   { id: 'caps', stage: 'packaging', en: 'Caps', he: 'מכסים', makers: [] },
   { id: 'capsules', stage: 'packaging', en: 'Capsules', he: 'כמוסות', makers: [] },
 

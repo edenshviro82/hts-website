@@ -22,6 +22,7 @@ Website of Hanin Technical Supply Ltd. (HTS), an Israeli agency that represents 
 - Use `margin-inline`, `padding-inline`, `inset-inline`, never left/right.
 - Red is for the one red object in each image, hover and focus. Nothing else is red.
 - Phone numbers and emails live only in `data/company.js`.
+- The legal texts describe what the site really does. Adding analytics, cookies or a form provider means changing them too (`docs/LEGAL.md`).
 - Every PR also updates this file and `docs/` when they change.
 
 ## Before a PR

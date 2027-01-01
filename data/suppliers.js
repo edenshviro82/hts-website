@@ -89,15 +89,6 @@ export const suppliers = [
     he: 'קווי אריזה ראשונית ומשנית מלאים לתעשיית התרופות ולתעשיות נוספות.',
   },
   {
-    id: 'iso',
-    name: 'ISO',
-    category: 'glass',
-    // The old address no longer belongs to the company. Waiting for a current one.
-    url: null,
-    en: 'Glass vials, bottles, and containers for pharma industries.',
-    he: 'בקבוקונים, בקבוקים ומכלי זכוכית לתעשיית התרופות.',
-  },
-  {
     id: 'lytzen',
     name: 'Lytzen',
     category: 'processing',

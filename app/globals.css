@@ -84,6 +84,7 @@ main:focus { outline: none; }
 .logos { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(36px, 5vw, 72px) clamp(28px, 5vw, 80px); }
 .logos li { display: grid; place-items: center; height: 60px; }
 .logos img { width: auto; height: auto; max-width: min(100%, 140px); max-height: 56px; filter: grayscale(1) contrast(1.15); mix-blend-mode: multiply; }
+.logos-note { max-width: 68ch; margin-block-start: clamp(32px, 4vw, 56px); font-size: 15px; color: var(--muted); }
 
 .rows { border-block-end: 1px solid var(--line); }
 .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4px 32px; align-items: baseline; padding-block: clamp(16px, 1.7vw, 24px); border-block-start: 1px solid var(--line); }
@@ -127,6 +128,8 @@ main:focus { outline: none; }
 .form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 32px; }
 .wide { grid-column: 1 / -1; }
 .field textarea { resize: vertical; }
+.notice { max-width: 68ch; margin-block-end: 24px; font-size: 16px; color: var(--muted); }
+.notice bdi { white-space: nowrap; }
 .note { margin-block-start: 14px; color: var(--muted); }
 .note:empty { display: none; }
 .contact-links { display: grid; justify-items: start; gap: 4px; font-size: 20px; }

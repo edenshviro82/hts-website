@@ -18,7 +18,7 @@ export default async function Page({ params }) {
         {t.about.paragraphs.map((p) => <p key={p}>{p}</p>)}
       </div>
       <h2 className="small-title">{t.home.clients}</h2>
-      <Clients clients={clients} />
+      <Clients clients={clients} note={t.home.clientsNote} />
     </div>
   );
 }

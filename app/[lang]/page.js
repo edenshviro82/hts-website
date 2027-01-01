@@ -64,7 +64,7 @@ export default async function Home({ params }) {
 
       <section className="section band">
         <h2 className="small-title">{t.clients}</h2>
-        <Clients clients={clients.slice(0, HOME_CLIENTS)} />
+        <Clients clients={clients.slice(0, HOME_CLIENTS)} note={t.clientsNote} />
       </section>
 
       <section className="section band">
