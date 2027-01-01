@@ -64,7 +64,7 @@ export const products = [
   { id: 'granulation', stage: 'process', en: 'Granulation', he: 'גרנולציה', makers: [] },
   { id: 'mixers', stage: 'process', en: 'Mixers', he: 'מערבלים', makers: ['silverson'] },
   { id: 'sieves', stage: 'process', en: 'Sieves', he: 'נפות', makers: ['russell-finex'] },
-  { id: 'tablet-press', stage: 'process', en: 'Tablet presses', he: 'מכבשי טבליות', makers: ['romaco-kilian'] },
+  { id: 'tablet-press', stage: 'process', en: 'Tablet presses', he: 'מכבשי טבליות', makers: [] },
   { id: 'valves', stage: 'process', en: 'Valves', he: 'שסתומים', makers: ['ima-active', 'mucon', 'mueller'] },
   { id: 'containers', stage: 'process', en: 'Containers', he: 'מכלים', makers: ['mueller'] },
   { id: 'drums', stage: 'process', en: 'Drums', he: 'חביות', makers: ['mueller'] },

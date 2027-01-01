@@ -20,5 +20,6 @@
 - Products are grouped by production stage instead of the old categories (for example, granulation was under filling machines and washing was under packing material).
 - "IMA Safe - North America" and "IMA Safe PG" are both shown as IMA Safe; all three had the same link.
 - The "Soon" product was removed.
+- Romaco Kilian is no longer named on tablet presses; the site says "Contact us for supplier information" there.
 - "Machinpex" is spelled Maschinpex, as the company writes it.
 - Hebrew machine-translation errors were corrected, such as חביות for drums and שפופרות for tubes.

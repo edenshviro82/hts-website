@@ -176,7 +176,6 @@ export const suppliers = [
 // Named on products only; they are not on the suppliers page.
 export const otherMakers = [
   { id: 'ima', name: 'IMA', url: 'https://imagroup.com/' },
-  { id: 'romaco-kilian', name: 'Romaco Kilian', url: 'https://www.romaco.com/' },
 ];
 
 const byId = new Map([...suppliers, ...otherMakers].map((s) => [s.id, s]));
