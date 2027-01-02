@@ -28,6 +28,8 @@ export const accessibility = {
       { ul: [
         'Links to suppliers lead to websites that HTS does not run, and their accessibility may differ.',
       ] },
+      { h: 'Meeting us' },
+      { p: 'HTS has no office that receives visitors. The service is given by phone, by email and in meetings arranged in advance. If you need an accessible meeting place or another adjustment, tell us when we arrange the meeting.' },
       { h: 'Help, and reporting a problem' },
       { p: 'If something on the website is not accessible to you, or you need the information in another way, contact us by phone or email. Please tell us which page it was, what you tried to do, and which browser or assistive technology you use.' },
       { contact: true },
@@ -55,6 +57,8 @@ export const accessibility = {
       { ul: [
         'הקישורים לספקים מובילים לאתרים ש-HTS אינה מפעילה, ורמת הנגישות בהם עשויה להיות שונה.',
       ] },
+      { h: 'פגישות' },
+      { p: 'ל-HTS אין משרד שמקבל קהל. השירות ניתן בטלפון, בדוא״ל ובפגישות שנקבעות מראש. אם דרוש לך מקום פגישה נגיש או התאמה אחרת, אפשר לומר לנו כשקובעים את הפגישה.' },
       { h: 'עזרה ודיווח על בעיה' },
       { p: 'אם משהו באתר לא נגיש לך, או שדרוש לך המידע בדרך אחרת, אפשר לפנות אלינו בטלפון או בדוא״ל. כדאי לציין באיזה דף מדובר, מה ניסית לעשות, ובאיזה דפדפן או טכנולוגיה מסייעת השתמשת.' },
       { contact: true },

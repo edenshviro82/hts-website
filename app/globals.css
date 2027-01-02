@@ -109,7 +109,7 @@ main:focus { outline: none; }
 .search input, .field :is(input, textarea) { display: block; width: 100%; min-height: 52px; padding: 10px 0; border: 0; border-block-end: 1px solid #74777d; border-radius: 0; background: none; font-size: 20px; }
 .search input:focus-visible, .field :is(input, textarea):focus-visible { outline: none; border-color: var(--red); box-shadow: 0 1px 0 var(--red); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chips button { min-height: 44px; padding: 0 18px; border: 1px solid #8a8d93; border-radius: 22px; background: none; font-size: 16px; }
+.chips button { min-height: 44px; padding: 0 18px; border: 1px solid #74777d; border-radius: 22px; background: none; font-size: 16px; }
 .chips button:hover { border-color: var(--ink); }
 .chips button[aria-pressed='true'] { border-color: var(--ink); background: var(--ink); color: #fff; }
 .count { color: var(--muted); font-size: 16px; }
