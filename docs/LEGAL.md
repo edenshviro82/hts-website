@@ -9,6 +9,10 @@ Written from the Israeli rules below on January 2, 2027. This is not legal advic
 | Privacy policy (`data/legal.js`) | The same law, sections 11, 13 and 14, in full |
 | Line under the client logos (`home.clientsNote`) | Trademarks: the logos only identify clients and do not suggest sponsorship. It does not replace a client's permission |
 
+## What HTS has to do
+
+The privacy policy says that an inquiry is deleted after 30 days unless a business contact follows. The website stores nothing, so this means deleting the email from the mailboxes that receive the form, and from the form provider's history if it keeps one.
+
 ## Update the texts when
 
 - analytics, cookies, ads or a chat are added: privacy policy, sections 1, 3 and 4
