@@ -14,4 +14,4 @@ Written from the Israeli rules below on January 2, 2027. This is not legal advic
 - analytics, cookies, ads or a chat are added: privacy policy, sections 1, 3 and 4
 - the form sends through another provider: privacy policy, section 4, and the notice
 - the site is checked by an expert, or a page with video or documents is added: accessibility statement
-- HTS has to appoint an accessibility coordinator: add the coordinator's name and contact details to the statement
+- HTS reaches 25 employees and has to appoint an accessibility coordinator (not required today): add the coordinator's name and contact details to the statement
