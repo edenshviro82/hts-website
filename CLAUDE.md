@@ -25,6 +25,10 @@ Website of Hanin Technical Supply Ltd. (HTS), an Israeli agency that represents 
 - The legal texts describe what the site really does. Adding analytics, cookies or a form provider means changing them too (`docs/LEGAL.md`).
 - Every PR also updates this file and `docs/` when they change.
 
+## Hosting
+
+Netlify publishes `main` to https://hts-hanin.com automatically, so merging a PR changes the live site. See `docs/HOSTING.md`.
+
 ## Before a PR
 
 `npm run lint && npm run build`, then look at `/en` and `/he` at 390px and 1280px.
